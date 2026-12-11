@@ -1,18 +1,18 @@
 """Write this dog's one-line Yelp review of living with its human.
 
-The review is one line seen from the floor up: the table gets an
-apology, the paw gets nothing, and rent under that table is one
-dropped chip most Fridays. The program writes it verbatim, so every
-run produces byte-identical output.
+The review is one line seen from the floor up: two beds were bought,
+the feet get slept on anyway, diagonally now, because feet can't
+sneak out. The program writes it verbatim, so every run produces
+byte-identical output.
 """
 
 import os
 
 REVIEW = (
-    "★★★★☆ He says sorry to the table when he bumps it. "
-    "My paw, stepped on twice this week, gets nothing. "
-    "I live under that table now. "
-    "Rent is one dropped chip, most Fridays. Fair."
+    "★★★★☆ He bought me a bed. I sleep on his feet. "
+    "He bought a bigger bed. Same feet, diagonally now. "
+    "Feet can't sneak out. The beds are fine. "
+    "The feet are the point."
 )
 
 
